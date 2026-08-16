@@ -49,3 +49,6 @@ I’m a **Senior Unity Programmer (8+ years)** expanding into **Unreal Engine & 
 This project is part of my portfolio to demonstrate versatility across engines and platforms.  
 
 ---
+
+## 📹 Project Video
+Watch the gameplay clip on LinkedIn: [Only Up Demo](https://lnkd.in/p/dP4fakwS)
